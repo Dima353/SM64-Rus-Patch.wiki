@@ -1,6 +1,6 @@
 ```bash
 sudo apt update && sudo apt install -y
-sudo apt install binutils-mips-linux-gnu bsdmainutils build-essential libaudiofile-dev pkg-config python3 wget unzip zlib1g-dev
+sudo apt install binutils-mips-linux-gnu bsdmainutils build-essential libaudiofile-dev pkg-config python3 wget unzip zlib1g-dev -y
 ```
 ```bash
 wget https://apt.devkitpro.org/install-devkitpro-pacman
@@ -9,7 +9,7 @@ sudo ./install-devkitpro-pacman
 ```
 
 ```bash
-dkp-pacman -Syu 3ds-dev --noconfirm
+sudo dkp-pacman -Syu 3ds-dev --noconfirm
 ```
 
 ```bash
