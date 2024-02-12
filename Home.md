@@ -4,3 +4,5 @@
 
 [Switch](https://github.com/Dima353/SM64-Rus-Patch/wiki/Switch)
 
+[3DS](https://github.com/Dima353/SM64-Rus-Patch/wiki/3DS)
+
